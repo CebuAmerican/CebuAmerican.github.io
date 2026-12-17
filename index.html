@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cebu America LLC — SoloSnap for iPhone</title>
+<meta name="description" content="Cebu America LLC is an independent software studio. SoloSnap captures the back and front cameras of your iPhone at the same time, so solo travelers get both sides of every moment in one shot.">
+<meta name="theme-color" content="#0D0E11">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#0D0E11;--s1:#17191E;--s2:#21242B;--hg:rgba(212,175,106,.16);--hi:rgba(245,242,236,.08);--iv:#F5F2EC;--sv:#9B978F;--gd:#D4AF6A;--gd2:#E6C88E;--maxw:1160px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--iv);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gd)}
+h2{font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.028em;font-weight:600;margin-top:14px}
+.lead{color:var(--sv);font-size:18px;line-height:1.65;margin-top:16px;max-width:620px}
+.sec{padding:112px 0;border-top:1px solid var(--hi)}
+.sec-head{max-width:680px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(13,14,17,.82);backdrop-filter:saturate(160%) blur(18px);-webkit-backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid var(--hi)}
+.nav .wrap{height:72px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;white-space:nowrap;font-size:13px;font-weight:600;letter-spacing:.22em;color:var(--iv);flex:none}
+.brand img{width:30px;height:30px;border-radius:7px;border:1px solid var(--hg)}
+.links{display:flex;gap:34px;font-size:14px;color:var(--sv)}
+.links a{transition:color .2s}
+.links a:hover{color:var(--gd2)}
+.hero{position:relative;overflow:hidden;padding:60px 0 72px}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(620px 420px at 78% 42%,rgba(212,175,106,.07),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.appicon{width:84px;height:84px;border-radius:19px;border:1px solid var(--hg);box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.badge{display:inline-flex;align-items:center;gap:9px;margin-top:30px;padding:7px 14px 7px 12px;border-radius:999px;border:1px solid var(--hg);background:var(--s1);font-size:11.5px;font-weight:600;letter-spacing:.18em;color:var(--gd);text-transform:uppercase}
+.badge i{width:6px;height:6px;border-radius:50%;background:var(--gd);display:inline-block}
+h1{font-size:clamp(42px,5.1vw,68px);line-height:1.04;letter-spacing:-.035em;font-weight:600;margin-top:22px}
+h1 span{color:var(--gd)}
+.hero p.sub{margin-top:24px;color:var(--sv);font-size:19px;line-height:1.65;max-width:520px}
+.cta{display:flex;align-items:center;gap:14px;margin-top:38px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:-.005em}
+.pill.gold{background:var(--gd);color:#14110B}
+.pill.gold svg{width:17px;height:17px}
+.pill.ghost{border:1px solid var(--hg);color:var(--iv);background:var(--s1);transition:border-color .2s,background .2s}
+.pill.ghost:hover{border-color:rgba(212,175,106,.45);background:var(--s2)}
+.meta{margin-top:26px;font-size:13.5px;color:var(--sv);letter-spacing:.01em}
+.meta b{color:var(--iv);font-weight:500}
+.stage{display:flex;justify-content:center;position:relative}
+.phone{position:relative;width:300px;height:626px;border-radius:54px;padding:11px;background:#1b1c20;border:1px solid rgba(212,175,106,.28);box-shadow:0 0 0 1px rgba(0,0,0,.6),0 40px 90px rgba(0,0,0,.65),0 0 80px rgba(212,175,106,.05)}
+.screen{position:relative;width:100%;height:100%;border-radius:44px;overflow:hidden;background:#0b0c0f}
+.screen .scene{position:absolute;inset:0;width:100%;height:100%}
+.island{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:92px;height:27px;border-radius:20px;background:#000;z-index:5}
+.inset{position:absolute;top:64px;right:18px;width:108px;height:136px;border-radius:18px;overflow:hidden;border:1.5px solid rgba(212,175,106,.85);box-shadow:0 12px 28px rgba(0,0,0,.5);z-index:4;background:#111}
+.inset svg{width:100%;height:100%;display:block}
+.inz{position:absolute;left:50%;bottom:7px;transform:translateX(-50%);font-size:10px;font-weight:600;color:var(--iv);background:rgba(13,14,17,.72);border:1px solid var(--hi);padding:1px 7px;border-radius:999px;z-index:2}
+.camui{position:absolute;left:0;right:0;bottom:0;padding:18px 18px 26px;z-index:4;background:linear-gradient(to top,rgba(13,14,17,.88),rgba(13,14,17,0))}
+.zoom{display:flex;justify-content:center;gap:6px;margin-bottom:16px}
+.zoom span{min-width:32px;height:32px;padding:0 6px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;color:rgba(245,242,236,.8);background:rgba(13,14,17,.55);border:1px solid var(--hi)}
+.zoom span.on{background:var(--gd);color:#14110B;border-color:var(--gd)}
+.modes-row{display:flex;justify-content:center;gap:22px;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(245,242,236,.55);margin-bottom:18px}
+.modes-row .on{color:var(--gd)}
+.shutter-row{display:flex;align-items:center;justify-content:space-between;padding:0 22px}
+.shutter-row .side{width:38px;height:38px;border-radius:50%;background:rgba(33,36,43,.85);border:1px solid var(--hi);display:flex;align-items:center;justify-content:center;color:var(--iv)}
+.shutter-row .side svg{width:17px;height:17px}
+.shutter{width:68px;height:68px;border-radius:50%;border:3px solid var(--iv);display:flex;align-items:center;justify-content:center}
+.shutter i{width:54px;height:54px;border-radius:50%;background:var(--iv);display:block}
+.float{position:absolute;background:rgba(23,25,30,.92);border:1px solid var(--hg);border-radius:14px;padding:11px 15px;box-shadow:0 18px 40px rgba(0,0,0,.5);font-size:13px;color:var(--iv);display:flex;align-items:center;gap:10px;white-space:nowrap}
+.float small{display:block;color:var(--sv);font-size:11.5px;letter-spacing:.02em}
+.float .dot{width:8px;height:8px;border-radius:50%;background:var(--gd);box-shadow:0 0 0 4px rgba(212,175,106,.14)}
+.f1{left:-52px;top:96px}.f2{right:-64px;bottom:236px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.card{background:var(--s1);border:1px solid var(--hg);border-radius:22px;padding:22px 22px 30px;display:flex;flex-direction:column}
+.thumb{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--s2);border:1px solid var(--hi);margin-bottom:26px}
+.thumb>svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.card .num{font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--gd)}
+.card h3{font-size:22px;font-weight:600;letter-spacing:-.02em;margin-top:8px}
+.card p{color:var(--sv);font-size:15.5px;line-height:1.65;margin-top:10px}
+.t-inset{position:absolute;top:12px;right:12px;width:36%;aspect-ratio:4/5;border-radius:10px;overflow:hidden;border:1.5px solid rgba(212,175,106,.9);box-shadow:0 8px 18px rgba(0,0,0,.45)}
+.t-inset svg{width:100%;height:100%;display:block}
+.t-split{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;gap:3px;background:var(--gd)}
+.t-split>div{position:relative;overflow:hidden;background:#111}
+.t-split svg{position:absolute;inset:0;width:100%;height:100%}
+.t-cut{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:62%;height:78%}
+.t-cut svg{width:100%;height:100%;display:block}
+.t-label{position:absolute;left:12px;bottom:12px;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--iv);background:rgba(13,14,17,.7);border:1px solid var(--hi);padding:3px 9px;border-radius:999px}
+.hl{padding:0;border-top:1px solid var(--hi);border-bottom:1px solid var(--hi);background:var(--s1)}
+.hl .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.hl .it{padding:40px 26px;border-left:1px solid var(--hi)}
+.hl .it:first-child{border-left:0;padding-left:0}
+.hl .k{font-size:20px;font-weight:600;letter-spacing:-.02em}
+.hl .k em{font-style:normal;color:var(--gd)}
+.hl .d{margin-top:6px;color:var(--sv);font-size:14.5px;line-height:1.55}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.principles{display:grid;gap:14px}
+.pr{background:var(--s1);border:1px solid var(--hi);border-radius:16px;padding:22px 24px;display:grid;grid-template-columns:40px 1fr;gap:16px;align-items:start}
+.pr .ic{width:40px;height:40px;border-radius:11px;background:var(--s2);border:1px solid var(--hg);display:flex;align-items:center;justify-content:center;color:var(--gd)}
+.pr .ic svg{width:19px;height:19px}
+.pr h4{font-size:16.5px;font-weight:600;letter-spacing:-.01em}
+.pr p{color:var(--sv);font-size:14.5px;line-height:1.6;margin-top:3px}
+.about p+p{margin-top:16px}
+.support{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+.mail{margin-top:30px;display:inline-flex;align-items:center;gap:14px;background:var(--s1);border:1px solid var(--hg);border-radius:16px;padding:16px 20px}
+.mail .ic{width:40px;height:40px;border-radius:11px;background:var(--s2);border:1px solid var(--hg);display:flex;align-items:center;justify-content:center;color:var(--gd)}
+.mail .ic svg{width:19px;height:19px}
+.mail small{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--sv);font-weight:600}
+.mail a{color:var(--gd2);font-size:17px;font-weight:500}
+.faq{display:grid;gap:12px}
+details{background:var(--s1);border:1px solid var(--hi);border-radius:16px;padding:0 24px}
+details[open]{border-color:var(--hg)}
+summary{list-style:none;cursor:pointer;padding:22px 0;font-size:17px;font-weight:500;display:flex;justify-content:space-between;align-items:center;gap:16px;letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:9px;height:9px;border-right:1.5px solid var(--gd);border-bottom:1.5px solid var(--gd);transform:rotate(45deg) translateY(-2px);transition:transform .2s;flex:none}
+details[open] summary:after{transform:rotate(-135deg) translateY(-2px)}
+details p{color:var(--sv);font-size:15.5px;line-height:1.65;padding:0 0 22px}
+.priv{background:var(--s1);border:1px solid var(--hg);border-radius:24px;padding:52px 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.checks{display:grid;gap:12px}
+.checks div{display:flex;gap:12px;align-items:center;color:var(--iv);font-size:15.5px}
+.checks svg{width:18px;height:18px;color:var(--gd);flex:none}
+.textlink{display:inline-flex;align-items:center;gap:8px;margin-top:26px;color:var(--gd2);font-weight:500;font-size:15.5px;border-bottom:1px solid rgba(212,175,106,.35);padding-bottom:2px}
+footer{border-top:1px solid var(--hi);padding:40px 0 48px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--sv);font-size:14px}
+footer .fl{display:flex;gap:28px}
+footer a:hover{color:var(--gd2)}
+.fbrand{display:flex;align-items:center;gap:10px;color:var(--iv);font-size:12px;font-weight:600;letter-spacing:.2em}
+.fbrand img{width:26px;height:26px;border-radius:6px;border:1px solid var(--hg)}
+.doc{max-width:780px;margin:0 auto;padding:88px 32px 96px}
+.doc h1{font-size:clamp(36px,4.4vw,54px)}
+.doc .upd{color:var(--sv);font-size:14.5px;margin-top:14px}
+.doc .intro{color:var(--sv);font-size:18.5px;line-height:1.7;margin-top:28px}
+.doc h2{font-size:22px;letter-spacing:-.015em;margin-top:48px}
+.doc p,.doc li{color:var(--sv);font-size:16.5px;line-height:1.75}
+.doc p{margin-top:12px}
+.doc ul{margin:12px 0 0 20px}
+.doc li+li{margin-top:6px}
+.doc strong{color:var(--iv);font-weight:500}
+.doc a{color:var(--gd2);border-bottom:1px solid rgba(212,175,106,.35)}
+.back{display:inline-flex;align-items:center;gap:8px;color:var(--sv);font-size:14.5px}
+.back:hover{color:var(--gd2)}
+@media (max-width:980px){
+ .hero .wrap{grid-template-columns:1fr;gap:72px}
+ .cards{grid-template-columns:1fr;max-width:480px}
+ .hl .wrap{grid-template-columns:1fr 1fr}
+ .hl .it{border-left:0;padding:28px 16px}
+ .about,.support,.priv{grid-template-columns:1fr;gap:40px}
+ .f1{left:0}.f2{right:0}
+ .links{gap:20px}
+}
+@media (max-width:600px){
+ .brand{font-size:11px;letter-spacing:.12em;gap:8px}.brand img{width:26px;height:26px}.links{gap:14px;font-size:13px}
+ .wrap{padding:0 20px}
+ .links a:nth-child(1),.links a:nth-child(3){display:none}
+ .sec{padding:80px 0}.hero{padding:64px 0 80px}
+ .hl .wrap{grid-template-columns:1fr}
+ .priv{padding:36px 24px}
+ .float{display:none}
+}
+</style>
+</head>
+<body id="top">
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="solosnap-icon.png" alt=""><span>CEBU AMERICA LLC</span></a>
+  <nav class="links" aria-label="Primary">
+    <a href="#solosnap">SoloSnap</a>
+    <a href="#modes">Modes</a>
+    <a href="#about">About</a>
+    <a href="#support">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero" id="solosnap">
+ <div class="wrap">
+  <div>
+   <img class="appicon" src="solosnap-icon.png" alt="SoloSnap app icon">
+   <div><span class="badge"><i></i>iOS · Coming to the App Store</span></div>
+   <h1>Both sides of every journey,<br><span>in one shot.</span></h1>
+   <p class="sub">SoloSnap fires your iPhone’s back and front cameras at the same moment, so the place you’re in and the person experiencing it are captured together. Made for solo travelers who are tired of asking strangers to take the photo.</p>
+   <div class="cta">
+    <span class="pill gold"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.81-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.77 2.28-1.61 2.79-.41 6.91 1.16 9.17.77 1.11 1.68 2.35 2.88 2.31 1.16-.05 1.59-.75 2.99-.75s1.79.75 3.01.72c1.24-.02 2.03-1.13 2.79-2.24.88-1.28 1.24-2.53 1.26-2.59-.03-.01-2.42-.93-2.45-3.67zM14.1 5.98c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.02.08 2.07-.52 2.71-1.29z"/></svg>Coming Soon on iOS</span>
+    <a class="pill ghost" href="#support">Contact Support</a>
+   </div>
+   <p class="meta"><b>SoloSnap</b> · by Cebu America LLC · One-time purchase, no subscription</p>
+  </div>
+
+  <div class="stage" aria-label="SoloSnap preview showing Picture-in-Picture">
+   <div class="phone"><div class="screen">
+    <svg class="scene bg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="skyh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1c26"/><stop offset=".55" stop-color="#3a2f33"/><stop offset=".8" stop-color="#7a5a45"/><stop offset="1" stop-color="#b98a55"/></linearGradient>
+<radialGradient id="sunh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4dca8" stop-opacity=".95"/><stop offset=".35" stop-color="#e2b873" stop-opacity=".55"/><stop offset="1" stop-color="#d4af6a" stop-opacity="0"/></radialGradient>
+<linearGradient id="seah" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d5544"/><stop offset=".25" stop-color="#2b2a30"/><stop offset="1" stop-color="#121317"/></linearGradient>
+<linearGradient id="m1h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3340"/><stop offset="1" stop-color="#1f1d25"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="url(#skyh)"/>
+<circle cx="205" cy="232" r="95" fill="url(#sunh)"/>
+<circle cx="205" cy="232" r="17" fill="#f3d9a3" opacity=".92"/>
+<path d="M0 236 L38 206 L70 222 L112 186 L150 214 L186 196 L214 218 L250 192 L300 224 L300 262 L0 262Z" fill="url(#m1h)" opacity=".9"/>
+<path d="M0 250 L52 232 L96 246 L140 228 L190 246 L240 230 L300 246 L300 262 L0 262Z" fill="#181820" opacity=".85"/>
+<rect y="260" width="300" height="140" fill="url(#seah)"/>
+<rect x="176" y="264" width="58" height="2" fill="#e6c88e" opacity=".45"/>
+<rect x="186" y="272" width="40" height="1.5" fill="#e6c88e" opacity=".32"/>
+<rect x="192" y="281" width="28" height="1.5" fill="#e6c88e" opacity=".22"/>
+<path d="M0 330 L300 318 L300 400 L0 400Z" fill="#0f1013"/>
+<path d="M0 330 L300 318" stroke="#d4af6a" stroke-opacity=".18" stroke-width="1.2"/>
+</svg>
+    <div class="island"></div>
+    <div class="inset"><svg viewBox="0 0 120 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="pbh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a31"/><stop offset="1" stop-color="#16171b"/></linearGradient>
+<linearGradient id="pgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ecd6"/><stop offset=".55" stop-color="#e3c68f"/><stop offset="1" stop-color="#b08f52"/></linearGradient></defs>
+<rect width="120" height="150" fill="url(#pbh)"/>
+<circle cx="60" cy="58" r="23" fill="url(#pgh)"/>
+<path d="M37 56 C37 30 83 30 83 56 C80 44 72 40 60 40 C48 40 40 44 37 56Z" fill="#2b2620" opacity=".85"/>
+<path d="M14 150 C14 112 34 96 60 96 C86 96 106 112 106 150Z" fill="url(#pgh)"/>
+</svg><span class="inz">1×</span></div>
+    <div class="camui">
+     <div class="zoom"><span>0.5</span><span class="on">1×</span><span>2</span><span>3</span><span>5</span></div>
+     <div class="modes-row"><span class="on">PiP</span><span>Split</span><span>Cutout</span></div>
+     <div class="shutter-row"><div class="side"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></div><div class="shutter"><i></i></div><div class="side"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13l-3-3M20 15H7l3 3"/></svg></div></div>
+    </div>
+   </div></div>
+   <div class="float f1"><span class="dot"></span><div>Back + front<div><small>Captured simultaneously</small></div></div></div>
+   <div class="float f2"><span class="dot"></span><div>Picture-in-Picture<div><small>Drag, resize, zoom</small></div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="modes">
+ <div class="wrap">
+  <div class="sec-head">
+   <div class="eyebrow">Three merge modes</div>
+   <h2>One pair of shots. Three ways to tell the story.</h2>
+   <p class="lead">After each capture, switch freely between modes and fine-tune the layout in review before you save. Nothing is locked in until you like it.</p>
+  </div>
+  <div class="cards">
+   <article class="card">
+    <div class="thumb"><svg class="scene bg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="skyp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1c26"/><stop offset=".55" stop-color="#3a2f33"/><stop offset=".8" stop-color="#7a5a45"/><stop offset="1" stop-color="#b98a55"/></linearGradient>
+<radialGradient id="sunp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4dca8" stop-opacity=".95"/><stop offset=".35" stop-color="#e2b873" stop-opacity=".55"/><stop offset="1" stop-color="#d4af6a" stop-opacity="0"/></radialGradient>
+<linearGradient id="seap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d5544"/><stop offset=".25" stop-color="#2b2a30"/><stop offset="1" stop-color="#121317"/></linearGradient>
+<linearGradient id="m1p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3340"/><stop offset="1" stop-color="#1f1d25"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="url(#skyp)"/>
+<circle cx="205" cy="232" r="95" fill="url(#sunp)"/>
+<circle cx="205" cy="232" r="17" fill="#f3d9a3" opacity=".92"/>
+<path d="M0 236 L38 206 L70 222 L112 186 L150 214 L186 196 L214 218 L250 192 L300 224 L300 262 L0 262Z" fill="url(#m1p)" opacity=".9"/>
+<path d="M0 250 L52 232 L96 246 L140 228 L190 246 L240 230 L300 246 L300 262 L0 262Z" fill="#181820" opacity=".85"/>
+<rect y="260" width="300" height="140" fill="url(#seap)"/>
+<rect x="176" y="264" width="58" height="2" fill="#e6c88e" opacity=".45"/>
+<rect x="186" y="272" width="40" height="1.5" fill="#e6c88e" opacity=".32"/>
+<rect x="192" y="281" width="28" height="1.5" fill="#e6c88e" opacity=".22"/>
+<path d="M0 330 L300 318 L300 400 L0 400Z" fill="#0f1013"/>
+<path d="M0 330 L300 318" stroke="#d4af6a" stroke-opacity=".18" stroke-width="1.2"/>
+</svg><div class="t-inset"><svg viewBox="0 0 120 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="pbp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a31"/><stop offset="1" stop-color="#16171b"/></linearGradient>
+<linearGradient id="pgp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ecd6"/><stop offset=".55" stop-color="#e3c68f"/><stop offset="1" stop-color="#b08f52"/></linearGradient></defs>
+<rect width="120" height="150" fill="url(#pbp)"/>
+<circle cx="60" cy="58" r="23" fill="url(#pgp)"/>
+<path d="M37 56 C37 30 83 30 83 56 C80 44 72 40 60 40 C48 40 40 44 37 56Z" fill="#2b2620" opacity=".85"/>
+<path d="M14 150 C14 112 34 96 60 96 C86 96 106 112 106 150Z" fill="url(#pgp)"/>
+</svg></div><span class="t-label">PiP</span></div>
+    <div class="num">01</div>
+    <h3>Picture-in-Picture</h3>
+    <p>A full-bleed scene with your portrait in a rounded corner frame. Drag it anywhere, pinch to resize, and zoom each camera independently.</p>
+   </article>
+   <article class="card">
+    <div class="thumb"><div class="t-split"><div><svg class="bg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="skys" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1c26"/><stop offset=".55" stop-color="#3a2f33"/><stop offset=".8" stop-color="#7a5a45"/><stop offset="1" stop-color="#b98a55"/></linearGradient>
+<radialGradient id="suns" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4dca8" stop-opacity=".95"/><stop offset=".35" stop-color="#e2b873" stop-opacity=".55"/><stop offset="1" stop-color="#d4af6a" stop-opacity="0"/></radialGradient>
+<linearGradient id="seas" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d5544"/><stop offset=".25" stop-color="#2b2a30"/><stop offset="1" stop-color="#121317"/></linearGradient>
+<linearGradient id="m1s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3340"/><stop offset="1" stop-color="#1f1d25"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="url(#skys)"/>
+<circle cx="205" cy="232" r="95" fill="url(#suns)"/>
+<circle cx="205" cy="232" r="17" fill="#f3d9a3" opacity=".92"/>
+<path d="M0 236 L38 206 L70 222 L112 186 L150 214 L186 196 L214 218 L250 192 L300 224 L300 262 L0 262Z" fill="url(#m1s)" opacity=".9"/>
+<path d="M0 250 L52 232 L96 246 L140 228 L190 246 L240 230 L300 246 L300 262 L0 262Z" fill="#181820" opacity=".85"/>
+<rect y="260" width="300" height="140" fill="url(#seas)"/>
+<rect x="176" y="264" width="58" height="2" fill="#e6c88e" opacity=".45"/>
+<rect x="186" y="272" width="40" height="1.5" fill="#e6c88e" opacity=".32"/>
+<rect x="192" y="281" width="28" height="1.5" fill="#e6c88e" opacity=".22"/>
+<path d="M0 330 L300 318 L300 400 L0 400Z" fill="#0f1013"/>
+<path d="M0 330 L300 318" stroke="#d4af6a" stroke-opacity=".18" stroke-width="1.2"/>
+</svg></div><div><svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><radialGradient id="pws" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#33333c"/><stop offset="1" stop-color="#15161a"/></radialGradient>
+<linearGradient id="pgws" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ecd6"/><stop offset=".55" stop-color="#e3c68f"/><stop offset="1" stop-color="#b08f52"/></linearGradient></defs>
+<rect width="300" height="150" fill="url(#pws)"/>
+<circle cx="150" cy="60" r="30" fill="url(#pgws)"/>
+<path d="M120 58 C120 24 180 24 180 58 C176 42 166 37 150 37 C134 37 124 42 120 58Z" fill="#2b2620" opacity=".85"/>
+<path d="M88 150 C88 112 114 96 150 96 C186 96 212 112 212 150Z" fill="url(#pgws)"/>
+</svg></div></div><span class="t-label">Split</span></div>
+    <div class="num">02</div>
+    <h3>Split-Screen</h3>
+    <p>A balanced view of both cameras in one frame, stacked top and bottom or placed side by side, separated by a clean divider.</p>
+   </article>
+   <article class="card">
+    <div class="thumb"><svg class="scene bg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="skyc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1c26"/><stop offset=".55" stop-color="#3a2f33"/><stop offset=".8" stop-color="#7a5a45"/><stop offset="1" stop-color="#b98a55"/></linearGradient>
+<radialGradient id="sunc" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4dca8" stop-opacity=".95"/><stop offset=".35" stop-color="#e2b873" stop-opacity=".55"/><stop offset="1" stop-color="#d4af6a" stop-opacity="0"/></radialGradient>
+<linearGradient id="seac" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d5544"/><stop offset=".25" stop-color="#2b2a30"/><stop offset="1" stop-color="#121317"/></linearGradient>
+<linearGradient id="m1c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3340"/><stop offset="1" stop-color="#1f1d25"/></linearGradient>
+</defs>
+<rect width="300" height="400" fill="url(#skyc)"/>
+<circle cx="205" cy="232" r="95" fill="url(#sunc)"/>
+<circle cx="205" cy="232" r="17" fill="#f3d9a3" opacity=".92"/>
+<path d="M0 236 L38 206 L70 222 L112 186 L150 214 L186 196 L214 218 L250 192 L300 224 L300 262 L0 262Z" fill="url(#m1c)" opacity=".9"/>
+<path d="M0 250 L52 232 L96 246 L140 228 L190 246 L240 230 L300 246 L300 262 L0 262Z" fill="#181820" opacity=".85"/>
+<rect y="260" width="300" height="140" fill="url(#seac)"/>
+<rect x="176" y="264" width="58" height="2" fill="#e6c88e" opacity=".45"/>
+<rect x="186" y="272" width="40" height="1.5" fill="#e6c88e" opacity=".32"/>
+<rect x="192" y="281" width="28" height="1.5" fill="#e6c88e" opacity=".22"/>
+<path d="M0 330 L300 318 L300 400 L0 400Z" fill="#0f1013"/>
+<path d="M0 330 L300 318" stroke="#d4af6a" stroke-opacity=".18" stroke-width="1.2"/>
+</svg><div class="t-cut"><svg viewBox="0 0 160 210" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ecd6"/><stop offset=".55" stop-color="#e0c28a"/><stop offset="1" stop-color="#a9874c"/></linearGradient></defs>
+<g stroke="#d4af6a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="80" cy="52" r="31" fill="url(#cg)"/>
+<path d="M50 44 C50 12 110 12 110 44 C104 28 94 24 80 24 C66 24 56 28 50 44Z" fill="#2b2620" stroke="#2b2620"/>
+<path d="M14 210 C14 156 40 126 80 126 C120 126 146 156 146 210Z" fill="url(#cg)"/>
+</g></svg></div><span class="t-label">Cutout</span></div>
+    <div class="num">03</div>
+    <h3>Scene Cutout</h3>
+    <p>On-device subject segmentation lifts you out of the selfie and places you seamlessly into the scene behind the lens. Drag, resize, and flip.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="hl" aria-label="Key highlights">
+ <div class="wrap">
+  <div class="it"><div class="k">Back <em>+</em> Front</div><div class="d">Simultaneous capture of both cameras with a single tap.</div></div>
+  <div class="it"><div class="k"><em>0.5×</em> to 5× Zoom</div><div class="d">Ultra Wide to telephoto reach, with pinch and preset controls.</div></div>
+  <div class="it"><div class="k">100% On-Device</div><div class="d">Every photo is processed on your iPhone. No servers, no uploads.</div></div>
+  <div class="it"><div class="k">One-Time Purchase</div><div class="d">Pay once. No subscription, no account required.</div></div>
+ </div>
+</section>
+
+<section class="sec" id="about">
+ <div class="wrap about">
+  <div>
+   <div class="eyebrow">About</div>
+   <h2>Cebu America LLC</h2>
+   <p class="lead">Cebu America LLC is an independent software studio crafting focused, privacy-first mobile photography tools for travelers.</p>
+   <p style="color:var(--sv)">We build small, considered apps that do one thing exceptionally well. Our first product, SoloSnap, was created for people who travel alone and still want to be in the picture, without handing their phone to a stranger.</p>
+   <p style="color:var(--sv)">Our approach is simple: keep processing on the device, keep the interface quiet and refined, and keep pricing honest.</p>
+  </div>
+  <div class="principles">
+   <div class="pr"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><circle cx="12" cy="12" r="3"/></svg></div><div><h4>Focused by design</h4><p>Purpose-built tools with a calm, uncluttered interface.</p></div></div>
+   <div class="pr"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></div><div><h4>Privacy-first</h4><p>Photos stay on your iPhone. No accounts, no analytics, no cloud.</p></div></div>
+   <div class="pr"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/></svg></div><div><h4>Made for travelers</h4><p>Built around the real moments of a journey, for the people taking them alone.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="support">
+ <div class="wrap support">
+  <div>
+   <div class="eyebrow">Support</div>
+   <h2>We’re here to help.</h2>
+   <p class="lead">Questions, feedback, or trouble with SoloSnap? Write to us and we’ll get back to you as soon as we can.</p>
+   <div class="mail"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7.5 12 13l8.5-5.5"/></svg></div><div><small>Email support</small><a href="mailto:support@cebuamerica.com">support@cebuamerica.com</a></div></div>
+  </div>
+  <div class="faq">
+   <details open><summary>Which iPhones does SoloSnap support?</summary><p>SoloSnap requires iOS 16 or later. Capturing the back and front cameras at the same time requires an iPhone XS, iPhone XR, or newer. On devices that don’t support simultaneous capture, SoloSnap opens a demo mode where you can combine two photos from your library.</p></details>
+   <details><summary>How does dual-camera capture work?</summary><p>Tap the shutter once and SoloSnap takes a photo from the back camera and the front camera at the same moment. In review, choose Picture-in-Picture, Split-Screen, or Scene Cutout, adjust the layout, then save or share.</p></details>
+   <details><summary>Where are my photos saved, and are they private?</summary><p>Finished photos are saved directly to your iPhone’s Photos library. All processing happens on your device. SoloSnap has no servers and never uploads your photos.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="privacy">
+ <div class="wrap">
+  <div class="priv">
+   <div>
+    <div class="eyebrow">Privacy Policy</div>
+    <h2>Your photos never leave your iPhone.</h2>
+    <p class="lead">SoloSnap is built so that your memories stay yours. Every capture, merge, and save happens entirely on your device.</p>
+    <a class="textlink" href="privacy.html">Read the full Privacy Policy →</a>
+   </div>
+   <div class="checks">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.7 2.7L16.2 9.5"/></svg><span>100% on-device photo processing</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.7 2.7L16.2 9.5"/></svg><span>No personal data collected</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.7 2.7L16.2 9.5"/></svg><span>No analytics or tracking</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.7 2.7L16.2 9.5"/></svg><span>No account required</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.7 2.7L16.2 9.5"/></svg><span>No cloud uploads</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fbrand"><img src="solosnap-icon.png" alt=""><span>CEBU AMERICA LLC</span></div>
+  <div>© 2026 Cebu America LLC. All rights reserved.</div>
+  <div class="fl"><a href="#support">Support</a><a href="privacy.html">Privacy Policy</a></div>
+</div></footer>
+</body>
+</html>
