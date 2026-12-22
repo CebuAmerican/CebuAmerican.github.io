@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cebu American LLC — SoloSnap for iPhone</title>
-<meta name="description" content="Cebu American LLC is an independent software studio. SoloSnap captures the back and front cameras of your iPhone at the same time, so solo travelers get both sides of every moment in one shot.">
+<meta name="description" content="Cebu American LLC is an independent software studio. SoloSnap is now available on the App Store. SoloSnap captures the back and front cameras of your iPhone at the same time, so solo travelers get both sides of every moment in one shot.">
 <meta name="theme-color" content="#0D0E11">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -41,6 +41,19 @@ h1 span{color:var(--gd)}
 .pill{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:-.005em}
 .pill.gold{background:var(--gd);color:#14110B}
 .pill.gold svg{width:17px;height:17px}
+.pill.store{height:58px;padding:0 26px 0 22px;gap:13px;border-radius:14px;background:#141519;color:var(--iv);border:1px solid rgba(212,175,106,.55);box-shadow:0 14px 34px rgba(0,0,0,.45),inset 0 1px 0 rgba(245,242,236,.05);transition:border-color .2s,background .2s,transform .2s,box-shadow .2s}
+.pill.store svg{width:26px;height:26px;color:var(--gd2);flex:none;margin-top:-2px;transition:color .2s}
+.pill.store .st{display:flex;flex-direction:column;line-height:1.12;text-align:left}
+.pill.store .st small{font-size:10.5px;font-weight:500;letter-spacing:.06em;color:var(--gd2)}
+.pill.store .st b{font-size:18px;font-weight:600;letter-spacing:-.015em;margin-top:2px}
+.pill.store:hover{border-color:var(--gd);background:#1d1f25;transform:translateY(-1px);box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 0 3px rgba(212,175,106,.14)}
+.pill.store:hover svg{color:var(--gd)}
+.pill.store:focus-visible{outline:2px solid var(--gd2);outline-offset:3px}
+.get{padding:0 0 112px}
+.get .box{position:relative;overflow:hidden;background:var(--s1);border:1px solid var(--hg);border-radius:24px;padding:52px 56px;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.get .box:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(520px 300px at 88% 50%,rgba(212,175,106,.09),transparent 70%)}
+.get .box>div{position:relative;max-width:600px}
+.get .cta{margin-top:0;position:relative}
 .pill.ghost{border:1px solid var(--hg);color:var(--iv);background:var(--s1);transition:border-color .2s,background .2s}
 .pill.ghost:hover{border-color:rgba(212,175,106,.45);background:var(--s2)}
 .meta{margin-top:26px;font-size:13.5px;color:var(--sv);letter-spacing:.01em}
@@ -153,6 +166,8 @@ footer a:hover{color:var(--gd2)}
  .hl .wrap{grid-template-columns:1fr}
  .priv{padding:36px 24px}
  .float{display:none}
+ .get{padding:0 0 80px}
+ .get .box{padding:36px 24px}
 }
 </style>
 </head>
@@ -173,14 +188,14 @@ footer a:hover{color:var(--gd2)}
  <div class="wrap">
   <div>
    <img class="appicon" src="solosnap-icon.png" alt="SoloSnap app icon">
-   <div><span class="badge"><i></i>iOS · Coming to the App Store</span></div>
+   <div><span class="badge"><i></i>Now Available on the App Store</span></div>
    <h1>Both sides of every journey,<br><span>in one shot.</span></h1>
    <p class="sub">SoloSnap fires your iPhone’s back and front cameras at the same moment, so the place you’re in and the person experiencing it are captured together. Made for solo travelers who are tired of asking strangers to take the photo.</p>
    <div class="cta">
-    <span class="pill gold"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.81-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.77 2.28-1.61 2.79-.41 6.91 1.16 9.17.77 1.11 1.68 2.35 2.88 2.31 1.16-.05 1.59-.75 2.99-.75s1.79.75 3.01.72c1.24-.02 2.03-1.13 2.79-2.24.88-1.28 1.24-2.53 1.26-2.59-.03-.01-2.42-.93-2.45-3.67zM14.1 5.98c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.02.08 2.07-.52 2.71-1.29z"/></svg>Coming Soon on iOS</span>
+    <a class="pill store" href="https://apps.apple.com/app/id6848927039" target="_blank" rel="noopener noreferrer" aria-label="Download SoloSnap on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.81-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.77 2.28-1.61 2.79-.41 6.91 1.16 9.17.77 1.11 1.68 2.35 2.88 2.31 1.16-.05 1.59-.75 2.99-.75s1.79.75 3.01.72c1.24-.02 2.03-1.13 2.79-2.24.88-1.28 1.24-2.53 1.26-2.59-.03-.01-2.42-.93-2.45-3.67zM14.1 5.98c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.02.08 2.07-.52 2.71-1.29z"/></svg><span class="st"><small>Download on the</small><b>App Store</b></span></a>
     <a class="pill ghost" href="#support">Contact Support</a>
    </div>
-   <p class="meta"><b>SoloSnap</b> · by Cebu American LLC · One-time purchase, no subscription</p>
+   <p class="meta"><b>SoloSnap</b> · by Cebu American LLC · $3.99 one-time purchase, no subscription</p>
   </div>
 
   <div class="stage" aria-label="SoloSnap preview showing Picture-in-Picture">
@@ -390,6 +405,17 @@ footer a:hover{color:var(--gd2)}
   </div>
  </div>
 </section>
+<section class="get" aria-label="Get SoloSnap on the App Store">
+ <div class="wrap"><div class="box">
+  <div>
+   <div class="eyebrow">Now on the App Store</div>
+   <h2>Get SoloSnap for your iPhone.</h2>
+   <p class="lead">SoloSnap is available now on the App Store for $3.99, a one-time purchase with no subscription.</p>
+  </div>
+  <div class="cta"><a class="pill store" href="https://apps.apple.com/app/id6848927039" target="_blank" rel="noopener noreferrer" aria-label="Download SoloSnap on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.81-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.77 2.28-1.61 2.79-.41 6.91 1.16 9.17.77 1.11 1.68 2.35 2.88 2.31 1.16-.05 1.59-.75 2.99-.75s1.79.75 3.01.72c1.24-.02 2.03-1.13 2.79-2.24.88-1.28 1.24-2.53 1.26-2.59-.03-.01-2.42-.93-2.45-3.67zM14.1 5.98c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.78-.97 2.83 1.02.08 2.07-.52 2.71-1.29z"/></svg><span class="st"><small>Download on the</small><b>App Store</b></span></a></div>
+ </div></div>
+</section>
+
 </main>
 
 <footer><div class="wrap">
