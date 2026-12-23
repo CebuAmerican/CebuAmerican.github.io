@@ -149,6 +149,20 @@ footer a:hover{color:var(--gd2)}
 .doc a{color:var(--gd2);border-bottom:1px solid rgba(212,175,106,.35)}
 .back{display:inline-flex;align-items:center;gap:8px;color:var(--sv);font-size:14.5px}
 .back:hover{color:var(--gd2)}
+.news{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;margin-top:56px}
+.nw{grid-column:span 2;background:var(--s1);border:1px solid var(--hg);border-radius:22px;padding:30px 28px 32px;display:flex;flex-direction:column}
+.nw:nth-child(4){grid-column:2 / span 2}
+.nw:nth-child(5){grid-column:4 / span 2}
+.nw .ic{width:48px;height:48px;border-radius:13px;background:var(--s2);border:1px solid var(--hg);display:flex;align-items:center;justify-content:center;color:var(--gd);margin-bottom:24px}
+.nw .ic svg{width:23px;height:23px}
+.nw .num{font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--gd)}
+.nw h3{font-size:21px;font-weight:600;letter-spacing:-.02em;margin-top:8px}
+.nw p{color:var(--sv);font-size:15.5px;line-height:1.65;margin-top:10px}
+.nw .note{margin-top:14px;font-size:13px;color:var(--sv);letter-spacing:.01em}
+@media (max-width:980px){
+ .news{grid-template-columns:1fr;max-width:480px}
+ .nw,.nw:nth-child(4),.nw:nth-child(5){grid-column:auto}
+}
 @media (max-width:980px){
  .hero .wrap{grid-template-columns:1fr;gap:72px}
  .cards{grid-template-columns:1fr;max-width:480px}
@@ -339,6 +353,49 @@ footer a:hover{color:var(--gd2)}
     <div class="num">03</div>
     <h3>Scene Cutout</h3>
     <p>On-device subject segmentation lifts you out of the selfie and places you seamlessly into the scene behind the lens. Drag, resize, and flip.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="new">
+ <div class="wrap">
+  <div class="sec-head">
+   <div class="eyebrow">What’s New in 1.1</div>
+   <h2>More control over every shot.</h2>
+   <p class="lead">SoloSnap 1.1 adds a self-timer, a classic shutter feel, brighter selfies, and hardware shutter options, all while keeping every photo on your iPhone.</p>
+  </div>
+  <div class="news">
+   <article class="nw">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.6 1.6M9.5 3h5M12 3v3M18.8 7.2l1.2-1.2"/></svg></div>
+    <div class="num">01</div>
+    <h3>3s &amp; 5s Self-Timer</h3>
+    <p>Give yourself a moment to step into the frame. Choose a 3- or 5-second countdown, watch the large gold numbers tick down, and tap anywhere to cancel before the shot fires.</p>
+   </article>
+   <article class="nw">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v6M20.1 8.5l-5.4 2.6M17 19.8l-2.6-5.4M4 15.5l5.4-2.6M7 4.2l2.6 5.4"/><circle cx="12" cy="12" r="3"/></svg></div>
+    <div class="num">02</div>
+    <h3>Classic Mechanical Shutter &amp; Iris Animation</h3>
+    <p>A real vintage film-camera shutter snap plays as you capture, while an eight-blade iris closes and opens over the preview. Choose Classic, System, or Off for the sound.</p>
+    <p class="note">Classic follows your iPhone’s Silent switch.</p>
+   </article>
+   <article class="nw">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></div>
+    <div class="num">03</div>
+    <h3>Front-Camera Brightness Boost</h3>
+    <p>Brighten your selfie inset in tricky lighting with a simple slider, so your face stays clear even when the scene behind you is bright. It adjusts only the front camera.</p>
+   </article>
+   <article class="nw">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M17 8v3.5M7 7.5v2M7 11.5v2"/></svg></div>
+    <div class="num">04</div>
+    <h3>Action Button &amp; Hardware Shutter</h3>
+    <p>Take a SoloSnap with the iPhone Action Button, the volume buttons, or Camera Control on supported iPhones, without reaching for the on-screen shutter.</p>
+   </article>
+   <article class="nw">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 5.8v5.4c0 4.4 3 8.1 7 9.8 4-1.7 7-5.4 7-9.8V5.8L12 3z"/><path d="m9 12.2 2.1 2.1 4-4.2"/></svg></div>
+    <div class="num">05</div>
+    <h3>Unsaved-Photo Guard</h3>
+    <p>If you tap back or Retake before saving or sharing, SoloSnap asks “Discard this photo?” first, so a great shot is never lost by accident.</p>
    </article>
   </div>
  </div>
